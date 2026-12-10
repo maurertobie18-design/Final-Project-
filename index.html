@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student proof-of-concept website exploring systems engineering, information architecture, user experience, and digital information literacy.">
+  <title>Digital Design | Proof of Concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Digital Design home">
+      <span class="brand-mark">D</span><span>DIGITAL<span class="brand-light"> DESIGN</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#systems">Systems Design</a>
+      <a class="nav-link" href="#architecture">Information Architecture</a>
+      <a class="nav-link" href="#ux">UX &amp; Visual Design</a>
+      <a class="nav-link" href="#misinformation">Bias &amp; Misinformation</a>
+      <a class="nav-link" href="#references">References</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page active" id="home" aria-labelledby="home-title">
+      <div class="hero home-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">PROOF OF CONCEPT WEBSITE</p>
+          <h1 id="home-title">Designing better<br><span>digital experiences.</span></h1>
+          <p class="hero-lead">Explore the systems, structures, design decisions, and information-literacy practices that make digital products useful, understandable, and trustworthy.</p>
+          <a class="primary-link" href="#systems">Explore the project <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-art" role="img" aria-label="Abstract glowing blue digital network illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="core"><span>UX</span><small>CONNECTED SYSTEMS</small></div>
+          <span class="node node-a">01</span><span class="node node-b">02</span><span class="node node-c">03</span><span class="node node-d">04</span>
+        </div>
+      </div>
+      <section class="intro-block">
+        <p class="eyebrow">THE PROJECT</p>
+        <h2>Four areas. One connected experience.</h2>
+        <p class="section-lead">A successful digital product requires more than attractive visuals. It needs a well-planned system, organized information, a flexible user experience, and responsible communication.</p>
+      </section>
+      <div class="topic-grid">
+        <a class="topic-card" href="#systems"><span class="card-number">01</span><h3>Systems Design</h3><p>How components, requirements, and teams work together.</p><span class="card-arrow">Explore →</span></a>
+        <a class="topic-card" href="#architecture"><span class="card-number">02</span><h3>Information Architecture</h3><p>How content is organized so people can find what they need.</p><span class="card-arrow">Explore →</span></a>
+        <a class="topic-card" href="#ux"><span class="card-number">03</span><h3>UX &amp; Visual Design</h3><p>How adaptable design supports different users and devices.</p><span class="card-arrow">Explore →</span></a>
+        <a class="topic-card" href="#misinformation"><span class="card-number">04</span><h3>Bias &amp; Misinformation</h3><p>How to recognize bias and evaluate information online.</p><span class="card-arrow">Explore →</span></a>
+      </div>
+      <div class="callout"><span class="callout-icon">✦</span><div><h3>The central idea</h3><p>Good digital experiences are intentionally planned, organized around users, tested across situations, and supported by trustworthy information.</p></div></div>
+    </section>
+
+    <section class="page" id="systems" aria-labelledby="systems-title">
+      <div class="page-hero">
+        <p class="eyebrow">01 / ENGINEERING &amp; ORGANIZATION</p>
+        <h1 id="systems-title">Systems Design,<br><span>Engineering, and Organization</span></h1>
+        <p class="hero-lead">Building complex systems requires planning, coordination, testing, and making sure every component works together.</p>
+        <div class="image-frame nasa-frame">
+          <img src="https://images-assets.nasa.gov/image/PIA23764/PIA23764~orig.jpg" alt="NASA Mars rover Perseverance during its mission" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+          <div class="image-caption">NASA mission imagery · Explore NASA's <a href="https://images.nasa.gov/" target="_blank" rel="noopener">image library</a> for additional spacecraft and engineering photographs.</div>
+        </div>
+      </div>
+      <div class="content-section">
+        <p class="eyebrow">THE FOUNDATION</p><h2>What is systems design and engineering?</h2>
+        <p>Systems design and engineering is the process of planning, organizing, and developing the different parts of a system so they work together to accomplish a specific goal. Instead of focusing on only one component, engineers consider how each part affects the entire system.</p>
+        <p>A spacecraft depends on multiple systems working together. Its communication, navigation, power, software, and scientific instruments must all operate correctly for the mission to succeed. NASA uses systems engineering processes to establish requirements, develop designs, integrate components, and verify that the completed system meets its intended purpose (National Aeronautics and Space Administration [NASA], n.d.-a).</p>
+      </div>
+      <div class="content-section">
+        <p class="eyebrow">CORE PRINCIPLES</p><h2>Five important principles</h2>
+        <div class="principle-grid">
+          <article class="principle"><span>01</span><h3>Define requirements</h3><p>Identify what the system must accomplish before development begins. Requirements give engineers and project teams clear goals.</p></article>
+          <article class="principle"><span>02</span><h3>Organize components</h3><p>Divide a complex system into smaller parts. Define how those parts connect and communicate with one another.</p></article>
+          <article class="principle"><span>03</span><h3>Prioritize reliability</h3><p>Consider what could go wrong, how the system will respond, and how to reduce risks before the system is put into operation.</p></article>
+          <article class="principle"><span>04</span><h3>Test and validate</h3><p>Test individual components and the complete system. Confirm that it meets technical requirements and accomplishes its intended purpose.</p></article>
+          <article class="principle"><span>05</span><h3>Plan for maintenance</h3><p>Systems need continued monitoring, updates, repairs, and improvements after they are launched or released.</p></article>
+        </div>
+      </div>
+      <div class="content-section feature-section">
+        <div><p class="eyebrow">REAL-WORLD EXAMPLE</p><h2>NASA systems engineering</h2>
+          <p>NASA provides a strong example of systems engineering because spacecraft are made up of many interconnected systems. A spacecraft cannot depend on one successful component; the entire system must work together.</p>
+          <p>During spacecraft development, NASA engineers establish mission requirements, design individual components, and integrate hardware and software. The spacecraft is then tested to help confirm that its systems can operate together and withstand the conditions it may encounter during its mission.</p>
+        </div>
+        <div class="system-list">
+          <div><b>POWER</b><span>Supplies electricity to spacecraft equipment.</span></div>
+          <div><b>COMMUNICATION</b><span>Allows the spacecraft to send and receive information.</span></div>
+          <div><b>NAVIGATION</b><span>Helps determine position and movement.</span></div>
+          <div><b>SOFTWARE</b><span>Coordinates commands and system operations.</span></div>
+          <div><b>INSTRUMENTS</b><span>Collect the information needed for the mission.</span></div>
+        </div>
+      </div>
+      <div class="why-box"><p class="eyebrow">WHY THIS EXAMPLE WORKS</p><h2>A system is only as strong as its coordination.</h2><p>NASA is an effective example because a spacecraft cannot succeed through one component alone. Its systems depend on one another. The example demonstrates interdependence, planning, testing, risk management, and coordination across engineering teams. It shows why engineers must look at the complete system rather than focus on individual parts. The same approach applies to websites, databases, and business applications.</p></div>
+      <div class="comparison">
+        <div><span class="eyebrow">VERIFICATION</span><h3>Did we build the system correctly?</h3><p>Checks whether the system meets its technical requirements and specifications.</p></div>
+        <div><span class="eyebrow">VALIDATION</span><h3>Did we build the correct system?</h3><p>Checks whether the completed system accomplishes its intended purpose and meets stakeholder needs.</p></div>
+      </div>
+      <p class="closing-copy">Systems design matters because even a well-designed individual component can fail to deliver results if it does not work with the rest of the system. Planning the structure, defining requirements, organizing components, and testing the final product helps create systems that are more reliable, secure, and easier to maintain.</p>
+    </section>
+
+    <section class="page" id="architecture" aria-labelledby="architecture-title">
+      <div class="page-hero">
+        <p class="eyebrow">02 / CONTENT &amp; STRUCTURE</p><h1 id="architecture-title">Content and<br><span>Information Architecture</span></h1>
+        <p class="hero-lead">Organizing information so visitors can understand a website, navigate between sections, and find what they are looking for.</p>
+        <div class="image-frame abstract-frame"><div class="architecture-art" aria-label="Illustration of a website sitemap"><div class="map-root">HOME</div><div class="map-branches"><span>SYSTEMS DESIGN</span><span>INFORMATION ARCHITECTURE</span><span>UX &amp; VISUAL DESIGN</span><span>BIAS &amp; MISINFORMATION</span></div><div class="map-foot">REFERENCES</div></div></div>
+      </div>
+      <div class="content-section"><p class="eyebrow">THE FOUNDATION</p><h2>What is information architecture?</h2>
+        <p>Information architecture is the process of organizing, structuring, and labeling information so users can easily find what they need. It helps determine how website pages are grouped, how navigation works, and where different types of content belong.</p>
+        <p>A website can contain useful information, but if visitors cannot locate it, the website will not be effective. Good information architecture focuses on the needs of the people using the website rather than simply organizing information around the organization that created it (Yale University, n.d.).</p>
+      </div>
+      <div class="content-section"><p class="eyebrow">CORE PRINCIPLES</p><h2>Five important principles</h2>
+        <div class="principle-grid">
+          <article class="principle"><span>01</span><h3>Organize related information</h3><p>Group similar topics and pages together. Visitors should be able to predict where information belongs based on the categories they see.</p></article>
+          <article class="principle"><span>02</span><h3>Create a clear hierarchy</h3><p>Arrange information from general topics to more specific topics. Important information should not be buried under too many layers.</p></article>
+          <article class="principle"><span>03</span><h3>Use simple navigation</h3><p>Menus should make it easy to move between sections. Navigation should be consistent and work on computers, tablets, and phones.</p></article>
+          <article class="principle"><span>04</span><h3>Use clear labels</h3><p>Page titles, headings, and menu names should describe the information visitors will find. Avoid confusing terms and unnecessary jargon.</p></article>
+          <article class="principle"><span>05</span><h3>Design for different users</h3><p>Organize content around what visitors need to accomplish. Make sure the structure remains understandable on different screen sizes.</p></article>
+        </div>
+      </div>
+      <div class="content-section"><p class="eyebrow">REAL-WORLD EXAMPLE</p><h2>Our website sitemap</h2><p>A sitemap is a visual representation of a website's structure. It shows how the homepage connects to the main sections and how those sections connect to more specific content.</p>
+        <div class="sitemap">
+          <div class="sitemap-home">HOME <small>Main landing page</small></div><div class="sitemap-line"></div>
+          <div class="sitemap-children"><div>01 <b>Systems Design</b><small>Engineering and organization</small></div><div>02 <b>Information Architecture</b><small>Content and navigation</small></div><div>03 <b>UX &amp; Visual Design</b><small>Appearance and usability</small></div><div>04 <b>Bias &amp; Misinformation</b><small>Media literacy and credibility</small></div></div>
+          <div class="sitemap-line"></div><div class="sitemap-home sitemap-reference">REFERENCES <small>Sources supporting all four sections</small></div>
+        </div>
+      </div>
+      <div class="why-box"><p class="eyebrow">WHY THIS EXAMPLE WORKS</p><h2>Structure should follow the visitor's needs.</h2><p>Our website separates the four major research topics into individual sections while keeping navigation consistent. Each topic has its own space, preventing unrelated information from being mixed together. The homepage acts as the starting point, the topic sections provide the main categories, and the references section gives visitors access to supporting research. This structure lets someone interested in systems engineering go directly to that section instead of searching through one long page. It also gives the project room to grow: new examples and images can be added without reorganizing the entire website.</p></div>
+      <p class="closing-copy">Good information architecture makes a website easier to understand and use. When information is organized logically, visitors spend less time searching and more time engaging with the content. Clear navigation, consistent labels, and a well-planned page hierarchy also make it easier to expand and maintain a website.</p>
+    </section>
+
+    <section class="page" id="ux" aria-labelledby="ux-title">
+      <div class="page-hero">
+        <p class="eyebrow">03 / USER EXPERIENCE &amp; VISUAL DESIGN</p><h1 id="ux-title">User Experience<br><span>and Visual Design</span></h1>
+        <p class="hero-lead">Designing websites that adapt to different users, devices, needs, and situations.</p>
+        <div class="image-frame responsive-visual"><div class="device device-desktop"><div class="device-top"></div><div class="device-content"><i></i><i></i><i></i><b></b></div></div><div class="device device-tablet"><div class="device-top"></div><div class="device-content"><i></i><i></i><b></b></div></div><div class="device device-phone"><div class="device-top"></div><div class="device-content"><i></i><i></i><b></b></div></div><span class="visual-label">ONE EXPERIENCE · MANY DEVICES</span></div>
+      </div>
+      <div class="content-section"><p class="eyebrow">THE FOUNDATION</p><h2>What is user experience design?</h2>
+        <p>User experience (UX) design focuses on how people interact with a website or digital product. It involves understanding what users need, how they navigate a website, and whether they can accomplish their goals without unnecessary difficulty.</p>
+        <p>Visual design focuses on how the product looks and communicates information through colors, typography, images, spacing, and layout. Although UX and visual design have different responsibilities, they work together to create an effective digital experience. A website can look attractive but still be difficult to use. Likewise, a website can function properly but have a confusing or unappealing appearance (Interaction Design Foundation, n.d.-a).</p>
+      </div>
+      <div class="content-section"><p class="eyebrow">THE BIG IDEA</p><h2>Why adjustability is so important</h2><p>One of the most important parts of UX design is making a website adaptable. Not everyone visits a website using the same device, screen size, internet connection, or physical abilities. A design that works perfectly on a desktop computer might be difficult to use on a phone.</p><p class="large-statement">A good website should adjust to its users—not expect every user to adjust to the website.</p>
+        <div class="principle-grid">
+          <article class="principle"><span>01</span><h3>Device and screen-size adjustments</h3><p>Layouts should fit desktops, tablets, and smartphones. Text, images, menus, and buttons should remain usable without constant zooming or horizontal scrolling.</p><strong>Why it matters:</strong><p>Visitors should have a consistent experience regardless of which device they use.</p></article>
+          <article class="principle"><span>02</span><h3>Accessibility adjustments</h3><p>Support text resizing, browser zoom, keyboard navigation, sufficient contrast, and screen readers.</p><strong>Why it matters:</strong><p>Flexible design helps remove barriers that could prevent someone from accessing information.</p></article>
+          <article class="principle"><span>03</span><h3>User preferences</h3><p>Where appropriate, let visitors adjust settings such as light or dark mode, text size, and language.</p><strong>Why it matters:</strong><p>Giving visitors control can make the website more comfortable and convenient.</p></article>
+          <article class="principle"><span>04</span><h3>Flexible layouts and navigation</h3><p>Content should reorganize itself when available screen space changes. Menus, images, and sections should remain understandable.</p><strong>Why it matters:</strong><p>A layout should not become confusing just because someone uses a smaller screen.</p></article>
+          <article class="principle"><span>05</span><h3>Continuous improvement</h3><p>Collect feedback, test the website, identify problems, and make adjustments over time.</p><strong>Why it matters:</strong><p>User needs and technology change. A website should continue improving.</p></article>
+        </div>
+      </div>
+      <div class="content-section"><p class="eyebrow">TWO APPROACHES</p><h2>Responsive vs. adaptive design</h2><div class="comparison">
+        <div><span class="eyebrow">RESPONSIVE DESIGN</span><h3>Fluid layouts</h3><p>The same website layout automatically adjusts to the available screen size. Flexible grids and media queries help content fit different devices.</p></div>
+        <div><span class="eyebrow">ADAPTIVE DESIGN</span><h3>Predefined layouts</h3><p>The website selects from different predefined layouts based on device or screen conditions. This can provide more specifically tailored experiences for selected sizes.</p></div>
+      </div><p>Both approaches aim to make digital experiences work across devices. The best approach depends on the audience, project requirements, and the experience designers want to provide (Interaction Design Foundation, n.d.-b).</p></div>
+      <div class="content-section"><p class="eyebrow">THE PROCESS</p><h2>Designing around the user</h2><div class="process-list"><div><b>01</b><span><strong>Research users</strong>Understand who will use the website, what devices they use, and what they need.</span></div><div><b>02</b><span><strong>Identify user needs</strong>Determine what could make the website difficult to use and what should be prioritized.</span></div><div><b>03</b><span><strong>Create flexible designs</strong>Develop layouts and prototypes that account for different screen sizes and accessibility needs.</span></div><div><b>04</b><span><strong>Test with users</strong>See how people interact with the website on different devices and identify problems.</span></div><div><b>05</b><span><strong>Make improvements</strong>Use feedback and testing results to adjust the design and improve the experience.</span></div></div></div>
+      <div class="why-box"><p class="eyebrow">REAL-WORLD EXAMPLE · OUR WEBSITE</p><h2>One website. Different users. Different devices.</h2><p>Our Proof of Concept website demonstrates UX design through separate topic sections, consistent navigation, a limited color palette, and a similar structure across pages. The repeated navigation helps visitors move between topics without learning a new system on every page. Organized content and clear headings make information easier to locate. Images and diagrams support the written explanations instead of simply decorating the pages.</p><p>To make the experience stronger, the finished website should be tested on a desktop, tablet, and phone. We should also check whether text remains readable when zoomed in, whether navigation works with a keyboard, and whether images and content adjust correctly. These tests help identify problems that might not be noticeable when viewing the website on only one computer.</p></div>
+      <div class="callout"><span class="callout-icon">✓</span><div><h3>Accessibility check</h3><p>WCAG 2.2 recommends a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text. Color should not be the only way information is communicated (World Wide Web Consortium, 2023).</p><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">Read the WCAG 2.2 guidelines ↗</a></div></div>
+      <p class="closing-copy">The most important lesson in UX design is that the website should be built around the people using it. Adjustability helps make digital products more inclusive, accessible, and convenient. It also gives designers the ability to improve a product as user expectations and technology change.</p>
+    </section>
+
+    <section class="page" id="misinformation" aria-labelledby="misinformation-title">
+      <div class="page-hero">
+        <p class="eyebrow">04 / DIGITAL INFORMATION LITERACY</p><h1 id="misinformation-title">Bias, Misinformation,<br><span>and Disinformation</span></h1>
+        <p class="hero-lead">Understanding how information can be misleading, recognizing bias, and learning how to evaluate what we see online.</p>
+        <div class="image-frame factcheck-art"><div class="fact-screen"><span>ONLINE INFORMATION</span><b>CHECK THE SOURCE</b><small>Evidence · Context · Credibility</small></div><div class="fact-lens">✓</div><div class="fact-tags"><span>BIAS</span><span>MISINFORMATION</span><span>DISINFORMATION</span></div></div>
+      </div>
+      <div class="content-section"><p class="eyebrow">THE FOUNDATION</p><h2>Understanding the differences</h2><p>The internet makes it easier than ever to access and share information. However, not everything published online is accurate, complete, or presented fairly. Understanding bias, misinformation, and disinformation helps people make more informed decisions about the content they read, watch, and share.</p>
+        <div class="definition-grid"><article><h3>Bias</h3><p>Personal beliefs, experiences, preferences, or interests can influence how information is selected, presented, or interpreted. Bias is not always intentional.</p></article><article><h3>Misinformation</h3><p>False or inaccurate information shared without the intention to deceive. Someone might share an incorrect statistic because they believe it is true.</p></article><article><h3>Disinformation</h3><p>False or misleading information deliberately created or shared to deceive, manipulate, or influence an audience.</p></article></div>
+        <p>The important difference between misinformation and disinformation is the intention behind sharing the information. Someone spreading misinformation may believe the claim is accurate, while disinformation involves an intentional effort to mislead (Security.org, 2026).</p>
+      </div>
+      <div class="content-section"><p class="eyebrow">HOW BIAS APPEARS</p><h2>How bias affects digital information</h2><p>Bias can influence what information people see and how they interpret it. It can appear in news articles, social media posts, advertisements, search results, and even the design of websites and applications.</p><p>One example is <strong>confirmation bias</strong>. This occurs when people give more attention to information that supports what they already believe while overlooking information that challenges their opinions.</p><p>Bias can also affect the people creating digital products. Trina Moore Pervall (2022) explains how unconscious biases can influence user research and design decisions. For example, designers might assume everyone uses a website in the same way they do. If they fail to consider different users and abilities, the result could be a product that excludes people.</p><div class="why-box compact"><h3>Why this matters</h3><p>Bias does not always appear as an obvious false statement. Sometimes it appears in what information is included, what is left out, which perspectives are represented, and whose needs are considered.</p></div></div>
+      <div class="content-section"><p class="eyebrow">COMMON WARNING SIGNS</p><h2>Five ways misleading information can affect people</h2><div class="principle-grid">
+        <article class="principle"><span>01</span><h3>Misleading headlines</h3><p>Headlines may exaggerate a story or leave out context to attract attention and encourage clicks.</p><strong>Why it matters:</strong><p>People sometimes share or react to a headline without reading the full article.</p></article>
+        <article class="principle"><span>02</span><h3>Repeated exposure</h3><p>Seeing the same claim repeatedly can make it seem more believable, even when it has not been verified.</p><strong>Why it matters:</strong><p>Repetition is not proof that something is true.</p></article>
+        <article class="principle"><span>03</span><h3>Manipulated images and videos</h3><p>Images, recordings, and videos can be edited or taken out of context.</p><strong>Why it matters:</strong><p>Visual evidence can appear convincing even when it does not accurately represent what happened.</p></article>
+        <article class="principle"><span>04</span><h3>Emotionally charged content</h3><p>Content designed to create anger, fear, or excitement can encourage people to react before checking accuracy.</p><strong>Why it matters:</strong><p>Strong emotional reactions can make people less likely to pause and investigate.</p></article>
+        <article class="principle"><span>05</span><h3>One-sided information</h3><p>A source may present selected evidence or perspectives while ignoring information that challenges its position.</p><strong>Why it matters:</strong><p>Looking at multiple credible perspectives provides a more complete understanding.</p></article>
+      </div></div>
+      <div class="content-section"><p class="eyebrow">A PRACTICAL TOOL</p><h2>The SIFT method</h2><p>SIFT is a framework developed by digital literacy expert Mike Caulfield. It provides four steps for investigating online information before accepting or sharing it.</p>
+        <div class="sift-list"><div><b>S</b><span><strong>Stop</strong>Pause before reacting or sharing. Consider whether the information is making you feel an unusually strong emotion.</span></div><div><b>I</b><span><strong>Investigate the source</strong>Find out who created the information, what organization published it, and whether the author has a credible background.</span></div><div><b>F</b><span><strong>Find better coverage</strong>Look for other trustworthy sources covering the same topic. Compare their evidence and explanations.</span></div><div><b>T</b><span><strong>Trace claims to the original context</strong>Follow statistics, quotes, photographs, and claims back to their original sources. Check whether they are presented accurately.</span></div></div>
+        <div class="callout"><span class="callout-icon">↗</span><div><h3>Lateral reading</h3><p>Lateral reading means leaving the website or post you are evaluating and opening other sources to investigate it. Instead of trusting a website based only on how professional it looks, research the organization, author, and claims using independent sources.</p></div></div>
+      </div>
+      <div class="content-section"><p class="eyebrow">REAL-WORLD EXAMPLE</p><h2>Evaluating a misleading online post</h2>
+        <div class="example-post"><span class="eyebrow">HYPOTHETICAL EXAMPLE</span><h3>“BREAKING: New research proves that using smartphones causes permanent memory loss!”</h3><p>The post includes a dramatic image and encourages everyone to share the warning immediately.</p><small>Illustrative example—not a real research finding.</small></div>
+        <h3>How to investigate the claim</h3><ol class="numbered-list"><li><strong>Stop:</strong> Do not immediately share the post just because the headline sounds alarming.</li><li><strong>Investigate the source:</strong> Identify who published the claim and whether the organization has a history of credible reporting.</li><li><strong>Find better coverage:</strong> Search for the same claim through established news organizations, universities, and scientific sources.</li><li><strong>Trace the claim:</strong> Look for the original research study. Check what it investigated, what its findings were, and whether the post accurately represents the results.</li></ol>
+      </div>
+      <div class="why-box"><p class="eyebrow">WHY THIS EXAMPLE WORKS</p><h2>Convincing does not always mean credible.</h2><p>This example demonstrates how a dramatic headline can make a claim appear more credible than it actually is. The post uses strong language, makes a broad statement about scientific research, and encourages immediate sharing without providing evidence. Applying SIFT changes the way a person responds. Instead of accepting the information based on its appearance or emotional impact, the person investigates the source and looks for supporting evidence. A claim can sound convincing while leaving out important details or misrepresenting the original research.</p></div>
+      <p class="closing-copy">Understanding bias and misinformation is important because the information people consume can influence their opinions, decisions, and behavior. By recognizing bias and using fact-checking methods such as SIFT, individuals can become more informed and responsible digital users.</p>
+    </section>
+
+    <section class="page" id="references" aria-labelledby="references-title">
+      <div class="page-hero reference-hero"><p class="eyebrow">RESEARCH &amp; ATTRIBUTION</p><h1 id="references-title">References &amp;<br><span>Further Reading</span></h1><p class="hero-lead">Sources used to support the research and examples throughout this website.</p></div>
+      <div class="content-section"><p class="eyebrow">APA-STYLE REFERENCES</p><h2>Research sources</h2>
+        <div class="reference-list">
+          <h3>Systems Design, Engineering, and Organization</h3>
+          <p>National Aeronautics and Space Administration. (n.d.-a). <em>2.0 Fundamentals of systems engineering</em>. NASA. <a href="https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/" target="_blank" rel="noopener">https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/</a></p>
+          <p>National Aeronautics and Space Administration. (n.d.-b). <em>4.0 System design processes</em>. NASA. <a href="https://www.nasa.gov/reference/4-0-system-design-processes/" target="_blank" rel="noopener">https://www.nasa.gov/reference/4-0-system-design-processes/</a></p>
+          <h3>Content and Information Architecture</h3>
+          <p>Yale University. (n.d.). <em>Site mapping and information architecture</em>. Usability &amp; Digital Accessibility. <a href="https://usability.yale.edu/ux/plan/establish-structure-findability/site-mapping-and-information-architecture" target="_blank" rel="noopener">https://usability.yale.edu/ux/plan/establish-structure-findability/site-mapping-and-information-architecture</a></p>
+          <h3>UX and Visual Design</h3>
+          <p>Interaction Design Foundation. (n.d.-a). <em>UX design processes</em>. <a href="https://ixdf.org/literature/topics/ux-design-processes" target="_blank" rel="noopener">https://ixdf.org/literature/topics/ux-design-processes</a></p>
+          <p>Interaction Design Foundation. (n.d.-b). <em>Adaptive design</em>. <a href="https://ixdf.org/literature/topics/adaptive-design" target="_blank" rel="noopener">https://ixdf.org/literature/topics/adaptive-design</a></p>
+          <p>World Wide Web Consortium. (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>. <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">https://www.w3.org/TR/WCAG22/</a></p>
+          <h3>Bias, Misinformation, and Disinformation</h3>
+          <p>Caulfield, M. (2017). <em>Web literacy for student fact-checkers</em>. <a href="https://webliteracy.pressbooks.com/" target="_blank" rel="noopener">https://webliteracy.pressbooks.com/</a></p>
+          <p>Cruz, B., &amp; Petrino, G. (2026, June 2). <em>Misinformation and disinformation: A guide for protecting yourself</em>. Security.org. <a href="https://www.security.org/digital-security/misinformation/" target="_blank" rel="noopener">https://www.security.org/digital-security/misinformation/</a></p>
+          <p>Pervall, T. M. (2022, September 29). <em>Unconscious biases that get in the way of inclusive design</em>. Smashing Magazine. <a href="https://www.smashingmagazine.com/2022/09/unconscious-biases-inclusive-design/" target="_blank" rel="noopener">https://www.smashingmagazine.com/2022/09/unconscious-biases-inclusive-design/</a></p>
+          <p>U.S. Department of Homeland Security. (2020). <em>Media literacy and critical thinking online</em>. <a href="https://www.dhs.gov/sites/default/files/publications/digital_media_literacy_0.pdf" target="_blank" rel="noopener">https://www.dhs.gov/sites/default/files/publications/digital_media_literacy_0.pdf</a></p>
+          <p>University of Washington Libraries. (n.d.). <em>Evaluating information</em>. <a href="https://guides.lib.uw.edu/research/evaluate/home" target="_blank" rel="noopener">https://guides.lib.uw.edu/research/evaluate/home</a></p>
+        </div>
+      </div>
+      <div class="callout"><span class="callout-icon">!</span><div><h3>Before submitting</h3><p>Verify publication dates, authors, and page titles against the live source pages. Confirm that each source is cited in the body of the website and that the reference list follows your instructor's APA requirements. Add image credits for any photographs you keep.</p></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">D</span><span>DIGITAL<span class="brand-light"> DESIGN</span></span></a><p>Proof of Concept · Digital Systems, Design, and Information Literacy</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
